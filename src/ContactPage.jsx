@@ -22,7 +22,7 @@ const ContactHeader = () => (
    CONTACT INFO CARDS
 ───────────────────────────────────────── */
 const ContactInfo = () => {
-  const wp = '919876543210';
+  const wp = '919605394139';
 
   return (
     <section className="bg-[#FFFFFF] px-6 md:px-10 lg:px-16 py-10">
