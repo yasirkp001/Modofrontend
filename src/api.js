@@ -18,7 +18,16 @@ export const getImageUrl = (path) => {
 };
 
 // Products
-export const getProducts = () => api.get('/api/products');
+// Share only concurrent requests. Later visits and retries fetch fresh data.
+let pendingProducts;
+export const getProducts = () => {
+  if (!pendingProducts) {
+    pendingProducts = api.get('/api/products').finally(() => {
+      pendingProducts = undefined;
+    });
+  }
+  return pendingProducts;
+};
 export const getProductById = (id) => api.get(`/api/products/${id}`);
 
 // Collections
