@@ -22,7 +22,8 @@ const ContactHeader = () => (
    CONTACT INFO CARDS
 ───────────────────────────────────────── */
 const ContactInfo = () => {
-  const wp = '919605394139';
+  const phone = '+91 96053 94139';
+  const digits = phone.replace(/\D/g, '');
 
   return (
     <section className="bg-[#FFFFFF] px-6 md:px-10 lg:px-16 py-10">
@@ -37,7 +38,7 @@ const ContactInfo = () => {
               </svg>
             </div>
             <p className="text-sm tracking-[0.2em] uppercase text-[#626262] font-sans font-medium mb-2">Phone</p>
-            <p className="text-sm text-[#111111] font-sans font-light">+91 98765 43210</p>
+            <a href={`tel:+${digits}`} className="text-sm text-[#111111] font-sans font-light hover:underline">{phone}</a>
             <p className="text-sm text-[#555555] font-sans font-light mt-1">Mon–Sat, 9am–7pm</p>
           </div>
 
@@ -78,7 +79,7 @@ const ContactInfo = () => {
               <p className="text-sm text-white font-sans font-light">Instant response</p>
             </div>
             <a
-              href={`https://wa.me/${wp}`}
+              href={`https://wa.me/${digits}`}
               target="_blank"
               rel="noreferrer"
               className="text-sm tracking-[0.1em] uppercase font-sans font-medium text-white hover:underline mt-2"
