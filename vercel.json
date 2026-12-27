@@ -7,7 +7,7 @@
     { "source": "/api/:path*", "destination": "https://modo-store-api.vercel.app/api/:path*" },
     { "source": "/uploads/:path*", "destination": "https://modo-store-api.vercel.app/uploads/:path*" },
     { "source": "/images/uploads/:path*", "destination": "https://modo-store-api.vercel.app/images/uploads/:path*" },
-    { "source": "/:page(home|about|mattresses|collections|contact|privacy|returns)", "destination": "/index.html" },
+    { "source": "/(home|about|mattresses|collections|contact|privacy|returns)", "destination": "/index.html" },
     { "source": "/product/:id", "destination": "/index.html" }
   ]
 }
